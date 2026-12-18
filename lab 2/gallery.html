@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Makes the layout responsive on mobile devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Student Information Website</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Site Header and Navigation Bar -->
+    <header>
+        <div class="container">
+            <h1>Student Information Website</h1>
+            <nav aria-label="Main Navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="container">
+        <!-- Photo Gallery Section -->
+        <section class="content-box">
+            <h2>Campus Photo Gallery</h2>
+            <p>Below are a few images showing key facilities available for students on campus.</p>
+
+            <div class="gallery-grid">
+                <figure class="gallery-item">
+                    <img src="images/library.png" alt="Central Library building illustration">
+                    <figcaption>Central Library</figcaption>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="images/computer-lab.png" alt="Computer Science Lab illustration">
+                    <figcaption>Computer Science Lab</figcaption>
+                </figure>
+
+                <figure class="gallery-item">
+                    <img src="images/classroom.png" alt="Lecture Hall illustration">
+                    <figcaption>Lecture Hall</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Embedded Video Section -->
+        <section class="content-box light-section">
+            <h2>Campus Introduction Video</h2>
+            <p>Watch this short video clip introducing the Student Information Portal:</p>
+            <div class="media-box">
+                <video controls width="600">
+                    <source src="media/campus-tour.mp4" type="video/mp4">
+                    Your browser does not support the HTML5 video tag.
+                </video>
+            </div>
+        </section>
+
+        <!-- Embedded Audio Section -->
+        <section class="content-box">
+            <h2>Student Welcome Audio</h2>
+            <p>Listen to the welcome audio announcement using the player below:</p>
+            <div class="media-box">
+                <audio controls>
+                    <source src="media/welcome-audio.mp3" type="audio/mpeg">
+                    Your browser does not support the HTML5 audio tag.
+                </audio>
+            </div>
+        </section>
+    </main>
+
+    <!-- Page Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Student Information Website | Web Technologies Lab Assignment</p>
+        </div>
+    </footer>
+
+    <!-- Link to external JavaScript file -->
+    <script src="js/script.js"></script>
+</body>
+</html>

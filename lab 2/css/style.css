@@ -1,0 +1,301 @@
+/* ===================================================
+   Student Information Website - External Stylesheet
+   Simple, beginner-friendly CSS3 with responsive rules
+   =================================================== */
+
+/* Reset basic box-sizing for predictable widths */
+* {
+    box-sizing: border-box;
+}
+
+/* Base Page Styling (Plain white background, readable typography) */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+/* Centered page container */
+.container {
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+/* Header & Navigation Bar */
+header {
+    background-color: #1e4d7b;
+    color: #ffffff;
+    padding: 16px 0;
+    border-bottom: 3px solid #163a5c;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+}
+
+.nav-links {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 12px;
+}
+
+.nav-links li a {
+    display: inline-block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 6px 12px;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.nav-links li a:hover {
+    background-color: #163a5c;
+}
+
+/* Highlights the current active page link */
+.nav-links li a.active {
+    background-color: #ffffff;
+    color: #1e4d7b;
+    font-weight: bold;
+}
+
+/* Main Content Area */
+main {
+    padding: 20px 0;
+}
+
+/* Standard Content Section */
+.content-box {
+    padding: 20px;
+    margin-bottom: 20px;
+    border: 1px solid #dddddd;
+    background-color: #ffffff;
+}
+
+/* Light-colored Section Variant */
+.light-section {
+    background-color: #f4f6f8;
+}
+
+h2 {
+    color: #1e4d7b;
+    margin-top: 0;
+}
+
+h3 {
+    color: #1e4d7b;
+    margin-top: 0;
+}
+
+/* Lists */
+.simple-list {
+    padding-left: 20px;
+}
+
+.simple-list li {
+    margin-bottom: 8px;
+}
+
+/* Images & Figures */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.featured-image {
+    margin: 16px 0 0 0;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    background-color: #f9fafb;
+}
+
+.featured-image figcaption {
+    margin-top: 8px;
+    font-size: 14px;
+    color: #555555;
+    text-align: center;
+}
+
+/* Gallery Grid */
+.gallery-grid {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.gallery-item {
+    flex: 1 1 250px;
+    margin: 0;
+    padding: 10px;
+    border: 1px solid #dddddd;
+    background-color: #f9fafb;
+}
+
+.gallery-item figcaption {
+    margin-top: 8px;
+    font-weight: bold;
+    font-size: 14px;
+    text-align: center;
+    color: #1e4d7b;
+}
+
+/* Video and Audio Containers */
+.media-box {
+    margin-top: 12px;
+}
+
+video {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid #cccccc;
+    background-color: #000000;
+}
+
+audio {
+    width: 100%;
+    max-width: 500px;
+}
+
+/* Simple Table (About Page) */
+.info-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.info-table th,
+.info-table td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+.info-table th {
+    background-color: #1e4d7b;
+    color: #ffffff;
+}
+
+.info-table tr:nth-child(even) {
+    background-color: #f4f6f8;
+}
+
+/* Contact Form Styling */
+.contact-form {
+    max-width: 600px;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 1px solid #bbbbbb;
+    border-radius: 4px;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1e4d7b;
+}
+
+/* Simple Button */
+.btn {
+    display: inline-block;
+    background-color: #1e4d7b;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    text-decoration: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #163a5c;
+}
+
+/* Form Status Message (Error / Success) */
+.form-message {
+    margin-top: 16px;
+    padding: 12px;
+    border-radius: 4px;
+    display: none;
+}
+
+.form-message.success {
+    display: block;
+    background-color: #e6f4ea;
+    color: #1e6b34;
+    border: 1px solid #9ad1a9;
+}
+
+.form-message.error {
+    display: block;
+    background-color: #fdecea;
+    color: #a12622;
+    border: 1px solid #e6a9a6;
+}
+
+/* Footer */
+footer {
+    background-color: #f4f6f8;
+    border-top: 1px solid #dddddd;
+    text-align: center;
+    padding: 14px 0;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555555;
+}
+
+/* ===================================================
+   Responsive Design - Basic Media Query for Mobile
+   =================================================== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 20px;
+        text-align: center;
+    }
+
+    /* Stack navigation links vertically on small screens */
+    .nav-links {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+    }
+
+    .nav-links li a {
+        display: block;
+        text-align: center;
+    }
+
+    .content-box {
+        padding: 14px;
+    }
+
+    /* Stack gallery items in one column */
+    .gallery-grid {
+        flex-direction: column;
+    }
+}

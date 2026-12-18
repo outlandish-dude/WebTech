@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rajdeep Dutta | Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- 1. Header and Navigation Bar -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#home" class="logo">Rajdeep Dutta</a>
+
+      <!-- Mobile Menu Toggle Button -->
+      <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav-menu">
+        Menu
+      </button>
+
+      <nav class="main-nav" id="nav-menu" aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. Home Section -->
+    <section id="home" class="section home-section">
+      <div class="container home-container">
+        <div class="home-text">
+          <h1>Hi, I'm Rajdeep Dutta.</h1>
+          <p class="subtitle">Computer Science Engineering Student | AI &amp; ML Enthusiast</p>
+          <p class="intro-text">
+            I am an undergraduate student at VIT-AP University passionate about building useful
+            software applications, exploring machine learning concepts, and creating clean web
+            experiences.
+          </p>
+          <a href="#projects" class="btn">View Projects</a>
+        </div>
+
+        <div class="home-image">
+          <!-- Simple SVG data URI placeholder so no external image file is required -->
+          <img src="E:\pictures\shantiniketan tour 25th dec 2025\IMG20251226121521.jpg" alt="Profile placeholder for Rajdeep Dutta"
+            width="300" height="300">
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. About Me Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="about-text">
+          I am a B.Tech Computer Science and Engineering student with a strong interest in
+          programming, artificial intelligence, web development, and emerging technologies. I enjoy
+          learning how intelligent systems work and applying those ideas to solve everyday
+          problems through practical projects.
+        </p>
+
+        <ul class="about-details">
+          <li><strong>College:</strong> VIT-AP University</li>
+          <li><strong>Degree:</strong> B.Tech CSE</li>
+          <li><strong>Specialization:</strong> Artificial Intelligence and Machine Learning</li>
+          <li><strong>Graduation Year:</strong> 2028</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 4. Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Skills</h2>
+
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Programming</h3>
+            <ul class="simple-list">
+              <li>Python</li>
+              <li>Java</li>
+              <li>C</li>
+              <li>JavaScript</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Web Development</h3>
+            <ul class="simple-list">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>React</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>AI / ML</h3>
+            <ul class="simple-list">
+              <li>Machine Learning</li>
+              <li>NLP</li>
+              <li>Generative AI</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Tools</h3>
+            <ul class="simple-list">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>Firebase</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+
+        <div class="projects-grid">
+          <article class="card project-card">
+            <h3>SafeStay AI</h3>
+            <p>
+              An AI-powered accommodation safety platform designed to help travelers evaluate stays.
+              It analyzes neighborhood and listing indicators to provide clear safety insights.
+            </p>
+            <p class="tech-used"><strong>Technologies:</strong> Python, Machine Learning, React</p>
+          </article>
+
+          <article class="card project-card">
+            <h3>ElectionPath</h3>
+            <p>
+              An AI-powered election information platform that makes civic details easier to read.
+              It summarizes key constituency information and helps users understand voting steps.
+            </p>
+            <p class="tech-used"><strong>Technologies:</strong> NLP, Generative AI, JavaScript, Firebase</p>
+          </article>
+
+          <article class="card project-card">
+            <h3>EcoQuest</h3>
+            <p>
+              A sustainability and carbon footprint project encouraging eco-friendly daily habits.
+              Users can track everyday choices and learn simple ways to reduce emissions.
+            </p>
+            <p class="tech-used"><strong>Technologies:</strong> HTML, CSS, JavaScript</p>
+          </article>
+
+          <article class="card project-card">
+            <h3>VoltShare</h3>
+            <p>
+              An energy-sharing simulation platform modeling how local solar producers share power.
+              It demonstrates balanced peer-to-peer energy distribution across a neighborhood grid.
+            </p>
+            <p class="tech-used"><strong>Technologies:</strong> Python, HTML, CSS, JavaScript</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+
+        <div class="card education-card">
+          <h3>VIT-AP University</h3>
+          <ol class="education-list">
+            <li>B.Tech in Computer Science and Engineering (AI &amp; ML)</li>
+            <li>Expected Graduation: 2028</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+
+        <div class="contact-layout">
+          <div class="contact-info">
+            <p>Feel free to reach out for collaborations, project discussions, or questions.</p>
+            <ul class="contact-links">
+              <li>
+                <strong>Email:</strong>
+                <a href="mailto:rajdeepdutta.rd2004@gmail.com">rajdeepdutta.rd2004@gmail.com</a>
+              </li>
+              <li>
+                <strong>GitHub:</strong>
+                <a href="https://github.com/outlandish-dude" target="_blank" rel="noopener noreferrer">
+                  github.com/outlandish-dude
+                </a>
+              </li>
+              <li>
+                <strong>LinkedIn:</strong>
+                <a href="https://www.linkedin.com/in/rajdeepdutta27/" target="_blank" rel="noopener noreferrer">
+                  linkedin.com/in/rajdeepdutta27
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" placeholder="Enter your name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Write your message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Submit</button>
+            <p id="form-message" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 8. Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <p>Copyright &copy; 2026 Rajdeep Dutta.</p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/outlandish-dude" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/rajdeepdutta27/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        </li>
+        <li><a href="mailto:rajdeepdutta.rd2004@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
